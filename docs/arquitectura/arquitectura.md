@@ -2591,3 +2591,12 @@ Versión de mantenimiento: no agrega funcionalidad. Reescribe el texto de las sk
 5. **`/sdd-continue` y `/sdd-status`** piden no usar un despachador de estado que haya dejado una instalación anterior, con las mismas palabras que el contrato de estado.
 6. **Al actualizar.** Actualizá DARQ y corré `darq update`; las skills nuevas se leen desde la sesión siguiente.
 
+
+## 7.7.13: engram 1.24.2
+
+Versión de mantenimiento: no agrega funcionalidad. Sube el engram fijado.
+
+1. **DARQ baja engram 1.24.2 desde el fork.** `content/mcp/engram.md` apunta a la release `v1.24.2` de `balerdis/engram`, con su checksum. Los miembros del archivo no cambian.
+2. **Lo que trae para quien usa DARQ:**
+   - El resumen de sesión cuenta bien los guardados hechos sin `session_id`, y el aviso de inactividad ya no aparece después de guardar (1.24.1).
+   - Ante `ambiguous_project` la persona elige el proyecto de la conversación: uno de los repos de la carpeta o uno que ya existe en la memoria. Un nombre que no existe devuelve los proyectos parecidos y solo se crea si la persona confirma que es nuevo; si prefiere no elegir, el agente sigue sin guardar esa memoria (1.24.2).
